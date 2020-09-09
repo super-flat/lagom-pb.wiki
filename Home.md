@@ -20,8 +20,6 @@ _**Scala**_ Developer velocity in [Lagom](https://www.lagomframework.com/documen
 
 * [Instrumentation](#instrumentation)
 
-* [Encryption](#encryption)
-
 
 ## Overview
 
@@ -377,3 +375,18 @@ class AccountGrpcServiceImpl(
     // your implementation goes in here
 }
 ```
+
+## Configuration
+
+Every [lagom-pb](https://github.com/super-flat/lagom-pb) based application must include the `lagompb.conf` into the given `application.conf`. 
+
+Kindly check the `lagompb.conf` file to see the various environment variables and configuration settings that can be overridden in the `application.conf`.
+
+For the readSide implementation kindly check the `reference.conf` of **_lagompb-readside package_** to see the various environment
+variables and configuration settings that can be overridden in the `application.conf`.
+
+## Instrumentation
+
+[lagom-pb](https://github.com/super-flat/lagom-pb) comes bundled with an instrumentation library [Kamon](https://kamon.io/). To turn on the instrumentation you can set this `lagompb.instrumentation.enabled=true` in your `application.conf`. 
+
+At the moment if you implement both REST and gRPC only the instrumentation for gRPC endpoints are properly captured. This is due to some issue with Kamon handling both HTTP/1  and HTTP/2 requests at the same time.
