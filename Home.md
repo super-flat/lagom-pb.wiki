@@ -35,7 +35,7 @@ So [lagom-pb](https://github.com/super-flat/lagom-pb) adds to [Lagom](https://ww
 
 1. Offering out of the box simple instrumentation using [Kamon](https://github.com/kamon-io/Kamon)
 
-### What do we mean by Simple events and commands handlers?
+### What do we mean by simple events and commands handlers?
 
 * Commands handlers : given current state of an entity and some command, validate the command and return an event (or fail). So we can depict a command handler as follow: `(Command, State) => Event`.
 
