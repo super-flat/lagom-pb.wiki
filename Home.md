@@ -8,18 +8,6 @@ _**Scala**_ Developer velocity in [Lagom](https://www.lagomframework.com/documen
 
 * [Write Model Implementation](#write-model-implementation)
 
-   * [Commands](#commands)
-
-   * [Events](#events)
-
-   * [State](#aggregate-state)
-
-   * [Commands Handlers](#commands-handlers)
-
-   * [Events Handlers](#events-handlers)
-
-   * [Aggregate](#aggregate)
-
 * [Read Model Implementation](#read-model-implementation)
 
 * [Rest API Implementation](#rest-api-implementation)
