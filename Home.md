@@ -53,21 +53,9 @@ We will see in the upcoming sections how one can easily implement an events and 
 
 There are only two libraries that are required:
 
-* [lagompb-core](https://search.maven.org/search?q=a:lagompb-core_2.13) which comes bundled with:
+* [lagompb-core](https://search.maven.org/search?q=a:lagompb-core_2.13) which comes bundled with _akka-grpc_, _scalapb_ and _play-grpc_ runtimes.
 
-   * akka-grpc runtime
-   
-   * scalapb runtime
-
-   * play-grpc runtime
-
-* [lagompb-plugin](https://search.maven.org/search?q=a:lagompb-plugin) which comes bundled with:
-
-   * [scalapb protoc plugin](https://github.com/scalapb/ScalaPB)
-
-   * [akka-grpc sbt plugin](https://github.com/akka/akka-grpc/tree/master/sbt-plugin/src)
-
-   * [lagom sbt plugin](https://github.com/lagom/lagom/tree/master/dev/sbt-plugin/src)
+* [lagompb-plugin](https://search.maven.org/search?q=a:lagompb-plugin) which comes bundled with _scalapb compiler_, _akka-grpc_, _lagom_ sbt plugins.
 
 So add to your `plugins.sbt`:
 
