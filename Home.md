@@ -385,6 +385,10 @@ Kindly check the `lagompb.conf` file to see the various environment variables an
 For the readSide implementation kindly check the `reference.conf` of **_lagompb-readside package_** to see the various environment
 variables and configuration settings that can be overridden in the `application.conf`.
 
+## Deployment
+
+The deployment is done like any lagom, akka or play application.
+
 ## Instrumentation
 
 [lagom-pb](https://github.com/super-flat/lagom-pb) comes bundled with an instrumentation library [Kamon](https://kamon.io/). To turn on the instrumentation you can set this `lagompb.instrumentation.enabled=true` in your `application.conf`. 
