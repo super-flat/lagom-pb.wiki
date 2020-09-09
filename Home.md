@@ -53,9 +53,9 @@ We will see in the upcoming sections how one can easily implement an events and 
 
 There are only two libraries that are required:
 
-* [lagompb-core](https://search.maven.org/search?q=a:lagompb-core_2.13) which comes bundled with _akka-grpc_, _scalapb_ and _play-grpc_ runtimes.
+* [lagompb-core](https://search.maven.org/search?q=a:lagompb-core_2.13) which comes bundled with the necessary runtimes and protobuf generators.
 
-* [lagompb-plugin](https://search.maven.org/search?q=a:lagompb-plugin) which comes bundled with _scalapb compiler_, _akka-grpc_, _lagom_ sbt plugins.
+* [lagompb-plugin](https://search.maven.org/search?q=a:lagompb-plugin) which comes bundled with the necessary sbt plugins required.
 
 So add to your `plugins.sbt`:
 
