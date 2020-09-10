@@ -10,23 +10,6 @@ Once the application is implemented then we can define the application loader by
 Example:
 
 ```scala
-package io.superflat.lagompb.samples.account
-
-import com.lightbend.lagom.scaladsl.akka.discovery.AkkaDiscoveryComponents
-import com.lightbend.lagom.scaladsl.api.Descriptor
-import com.lightbend.lagom.scaladsl.devmode.LagomDevModeComponents
-import com.lightbend.lagom.scaladsl.server.{
-  LagomApplication,
-  LagomApplicationContext,
-  LagomApplicationLoader,
-  LagomServer
-}
-import com.softwaremill.macwire.wire
-import io.superflat.lagompb.{AggregateRoot, BaseApplication, CommandHandler, EventHandler}
-import io.superflat.lagompb.encryption.{NoEncryption, ProtoEncryption}
-import io.superflat.lagompb.samples.account.api.AccountService
-import io.superflat.lagompb.samples.protobuf.account.state.BankAccount
-
 abstract class AccountApplication(context: LagomApplicationContext) extends BaseApplication(context) {
   // Let us hook in the readSide Processor
   lazy val accountRepository: AccountRepository =
@@ -69,9 +52,5 @@ Example:
 
 ```hocon
 include "lagompb.conf"
-play {
-	application {
-		loader = io.superflat.lagompb.samples.account.AccountApplicationLoader
-	}
-}
+play.application.loader=io.superflat.lagompb.samples.account.AccountApplicationLoader
 ```
