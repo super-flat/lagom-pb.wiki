@@ -4,6 +4,7 @@ The application loader defines how your lagom-pb/lagom based application should 
 * the production mode
 
 To define the application loader, we must _**first**_ define the application by extending the `io.superflat.lagompb.BaseApplication`. 
+
 Once the application is implemented then we can define the application loader by extending the `com.lightbend.lagom.scaladsl.server.LagomApplicationLoader`.
 
 Example:
