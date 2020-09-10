@@ -1,0 +1,1 @@
+The deployment is done like any lagom, akka or play application.
