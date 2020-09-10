@@ -1,40 +1,21 @@
-## Overview
+## Documentation
 
 [Get Started](Get-Started)
 
+[Write Model](Write-Model)
 
-## Write Model
+[Read Model](Read-Model)
 
-[Overview](Overview)
+[REST API](REST-API)
 
-[Commands](Commands)
+[gRPC](gRPC)
 
-[Events](Events)
+[Configuration](Configuration)
 
-[State](State)
+[Application Loader](Application-Loader)
 
-[Commands Handlers](Commands-Handlers)
+[Deployment](Deployment)
 
-[Events Handlers](Events-Handlers)
+[Instrumentation](Instrumentation)
 
-[Aggregate](Aggregate)
-
-## Read Model
-
-[Overview](Overview)
-
-[Implementation](Implementation)
-
-## [REST API](REST-API)
-
-## [gRPC](gRPC) 
-
-## [Configuration](Configuration)
-
-## [Application Loader](Application-Loader)
-
-#€ [Deployment](Deployment)
-
-## [Instrumentation](Instrumentation)
-
-## [Encryption](Encryption)
+[Encryption](Encryption)
