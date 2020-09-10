@@ -1,6 +1,6 @@
 To implement a REST API you will need to define a service definition and implement that service definition. 
 
-This helps interact with both the [Write Side](#write-model-implementation) and the [Read Side](#read-model-implementation).
+This helps interact with both the [Write Side](Write-Model) and the [Read Side](Read-Model).
 
 * To define the service definition you will extend the following trait: `io.superflat.lagompb.BaseService`.
 
