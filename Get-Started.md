@@ -7,14 +7,14 @@ There are only two libraries that are required:
 So add to your `plugins.sbt`:
 
 ```scala
-addSbtPlugin("io.superflat" % "lagompb-plugin" % "0.8.2")
+addSbtPlugin("io.superflat" % "lagompb-plugin" % "0.9.0")
 ```
 
 and to your `build.sbt`:
 
 ```scala
 libraryDependencies ++= Seq(
-  "io.superflat" %% "lagompb-core" % "0.8.2",
-  "io.superflat" %% "lagompb-core" % "0.8.2" % "protobuf" // this will add the necessary runtimes
+  "io.superflat" %% "lagompb-core" % "0.9.0",
+  "io.superflat" %% "lagompb-core" % "0.9.0" % "protobuf" // this will add the necessary runtimes
 )
 ```
