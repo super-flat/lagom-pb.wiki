@@ -26,7 +26,7 @@ You will need to add to your `build.sbt`:
 
 ```scala
 libraryDependencies ++= Seq(
- "io.superflat" %% "lagompb-readside" % "0.8.2"
+ "io.superflat" %% "lagompb-readside" % "0.9.0"
 )
 ```
 
