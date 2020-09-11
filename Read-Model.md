@@ -1,4 +1,4 @@
-The read model help create another view of the data that is tailored to the queries that the service provides. Via the read model, the events persisted on the write model are made available to create that other view of the data. Bear in mind this is eventual consistent.
+The read model helps create another view of the data that is tailored to the queries that the service provides. Via the read model, the events persisted on the write model are made available to create that other view of the data. Bear in mind this is eventual consistent.
 
 It’s also responsible for tracking which events it has handled. This is done using offsets.
 
@@ -6,7 +6,7 @@ Each event produced by a persistent entity has an offset. Event processing happe
 
 [lagom-pb](https://github.com/super-flat/lagom-pb) makes use of [Akka Projection](https://doc.akka.io/docs/akka-projection/current/index.html) to facilitate the implementation of the readside. The developer does not need to know anything about Akka Projection.
 
-With [lagom-pb](https://github.com/super-flat/lagom-pb) read model, one can implement as many as he/she wants read model depending upon his/her need. For instance an application can have a read model implementation for a specific event to send emails and an another read model implementation for another event to handle auditing.
+With [lagom-pb](https://github.com/super-flat/lagom-pb) read model, one can implement as many read models as they desire. For instance an application can have a read model implementation for a specific event to send emails and an another read model implementation for another event to handle auditing.
 
 Another notable feature of [lagom-pb](https://github.com/super-flat/lagom-pb) read model is that it makes it available the corresponding state of each event processed. So there is no need for an application developer to do some kind of map/reduce operation on events to get the current state in point in time.
 
