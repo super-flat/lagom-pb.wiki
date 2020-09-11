@@ -16,7 +16,7 @@ So [lagom-pb](https://github.com/super-flat/lagom-pb) adds to [Lagom](https://ww
 
 * Events handlers: given current state of an entity and an event, return a new state for that entity (never fail!). So we can depict an event handler as follow: `(Event, State) => State`.
 
-As much as these concepts are sweetly handled in [Lagom](https://www.lagomframework.com/documentation/1.6.x/scala/Home.html) they do not make it flexible for a developer to focus solely on the business logic because he has to deal with some Akka concepts.
+As much as these concepts are sweetly handled in [Lagom](https://www.lagomframework.com/documentation/1.6.x/scala/Home.html) they do not make it flexible for a developer to focus solely on the business logic because they have to deal with some Akka concepts.
 
 So we believe given the developer simple interfaces with very limited Akka concepts can enhance velocity in implementation and in testing by merely focusing on what is at stake which is the business model. Of course some [Google Protocol Buffers](https://developers.google.com/protocol-buffers) knowledge are needed.
 
