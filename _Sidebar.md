@@ -16,6 +16,4 @@
 
 [Deployment](Deployment)
 
-[Instrumentation](Instrumentation)
-
 [Encryption](Encryption)
