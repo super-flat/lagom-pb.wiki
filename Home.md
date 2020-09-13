@@ -20,7 +20,5 @@ _**Scala**_ Developer velocity in [Lagom](https://www.lagomframework.com/documen
 
 * [Deployment](Deployment)
 
-* [Instrumentation](Instrumentation)
-
 * [Encryption](Encryption)
 
